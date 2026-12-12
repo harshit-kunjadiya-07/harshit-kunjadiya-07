@@ -130,21 +130,35 @@ Goal       : Become a Professional Developer
 
 ---
 
-## 🏆 GitHub Trophies
+
+---
+
+## 📊 GitHub Performance
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=harshit-kunjadiya-07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" width="100%" alt="GitHub Trophies"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=harshit-kunjadiya-07&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00E5FF&icon_color=A78BFA&text_color=FFFFFF" alt="GitHub Performance"/>
 
 </div>
 
 ---
 
-## 🐍 GitHub Contribution Snake
+## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/harshit-kunjadiya-07/harshit-kunjadiya-07/output/snake.svg" width="100%" alt="Contribution Snake"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshit-kunjadiya-07&bg_color=0D1117&color=00E5FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity"/>
+
 </div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshit-kunjadiya-07&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF" alt="GitHub Streak"/>
+</div>
+
 ---
 
 ## 🌐 Connect With Me
