@@ -1,10 +1,9 @@
- <div align="center">
+ 
+<div align="center">
 
-<!-- NEON ANIMATED HEADER -->
+<!-- ANIMATED NEON HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:6D28D9,100:06B6D4&height=200&section=header&text=HARSHIT%20KUNJADIYA&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20REACT.JS%20DEVELOPER&descSize=16&descAlignY=60"/>
-
-<!-- TYPING ANIMATION -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6D28D9,100:00E5FF&height=200&section=header&text=HARSHIT%20KUNJADIYA&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20REACT.JS%20DEVELOPER&descSize=16&descAlignY=60"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Frontend+Developer;React.js+Developer;Building+Modern+Websites;Code+%7C+Create+%7C+Innovate;Never+Stop+Learning"/>
 
@@ -12,7 +11,7 @@
 
 ---
 
-<!-- DEVELOPER INFORMATION -->
+## 👨‍💻 Developer Information
 
 <table width="100%">
 <tr>
@@ -25,30 +24,48 @@
 <p>⚡ Frontend Developer</p>
 
 <a href="https://github.com/harshit-kunjadiya-07">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 
 <td width="65%" valign="middle">
 
-<h2 align="center">👨‍💻 Developer Information</h2>
+<h3 align="center">🚀 My Developer Profile</h3>
 
-<pre>
-Name       : Harshit Kunjadiya
-Location   : India
-Role       : Frontend Developer
-Learning   : React.js, JavaScript
-Skills     : HTML, CSS, JavaScript
-Tools      : VS Code, Git, GitHub
-Interest   : UI/UX Design, Web Development
-Project    : BMW Inspired Website
-Goal       : Become a Professional Developer
-</pre>
+```yaml
+name: Harshit Kunjadiya
+location: India
+role: Frontend Developer
+
+learning:
+  - React.js
+  - JavaScript
+
+skills:
+  - HTML
+  - CSS
+  - JavaScript
+  - React.js
+
+tools:
+  - VS Code
+  - Git
+  - GitHub
+
+interests:
+  - UI/UX Design
+  - Responsive Websites
+  - Web Development
+
+current_project: BMW Inspired Website
+
+goal: Become a Professional Developer
+```
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=400&lines=Code+%7C+Create+%7C+Innovate;Think+%7C+Build+%7C+Improve;Never+Stop+Learning"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=400&lines=Code+%7C+Create+%7C+Innovate;Think+%7C+Build+%7C+Improve;Never+Stop+Learning"/>
 
 </div>
 
@@ -59,6 +76,12 @@ Goal       : Become a Professional Developer
 ---
 
 ## 🚀 About Me
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&lines=Welcome+To+My+GitHub+Profile!;I+Love+Building+Modern+Websites;Learning+React.js+Every+Day"/>
+
+</div>
 
 - 💻 Interested in frontend web development.
 - 🌱 Currently learning React.js and JavaScript.
@@ -116,47 +139,44 @@ Goal       : Become a Professional Developer
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshit-kunjadiya-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=00E5FF&text_color=FFFFFF" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshit-kunjadiya-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=A78BFA&text_color=FFFFFF" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshit-kunjadiya-07&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=00E5FF&currStreakLabel=A78BFA" alt="GitHub Streak"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshit-kunjadiya-07&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF" alt="GitHub Streak"/>
 
-</div>
+<br/>
 
-<div align="center">
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshit-kunjadiya-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF" alt="Top Languages"/>
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshit-kunjadiya-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF" alt="Top Languages"/>
 
 </div>
 
 ---
 
-
----
-
-## 📊 GitHub Performance
+## ⚡ GitHub Activity Graph
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=harshit-kunjadiya-07&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00E5FF&icon_color=A78BFA&text_color=FFFFFF" alt="GitHub Performance"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshit-kunjadiya-07&bg_color=0D1117&color=00E5FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="GitHub Activity Graph"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshit-kunjadiya-07&bg_color=0D1117&color=00E5FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=harshit-kunjadiya-07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" alt="GitHub Trophies"/>
 
 </div>
 
 ---
 
-## 🔥 GitHub Streak
+## 🐍 GitHub Contribution Snake
 
 <div align="center">
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshit-kunjadiya-07&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF" alt="GitHub Streak"/>
+
+<img src="https://raw.githubusercontent.com/harshit-kunjadiya-07/harshit-kunjadiya-07/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+
 </div>
 
 ---
@@ -166,7 +186,11 @@ Goal       : Become a Professional Developer
 <div align="center">
 
 <a href="https://github.com/harshit-kunjadiya-07">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
@@ -175,10 +199,10 @@ Goal       : Become a Professional Developer
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning+Keep+Building;See+You+Again!"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&lines=Thanks+For+Visiting+My+Profile!;Keep+Learning+Keep+Building;Code+%7C+Create+%7C+Innovate"/>
 
 <h3>⭐ CODE • CREATE • INNOVATE ⭐</h3>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:6D28D9,100:06B6D4&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6D28D9,100:00E5FF&height=120&section=footer"/>
 
 </div>
