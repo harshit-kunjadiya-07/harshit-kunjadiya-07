@@ -140,13 +140,13 @@ Goal       : Become a Professional Developer
 
 ---
 
+
 ## 🐍 GitHub Contribution Snake
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/harshit-kunjadiya-07/harshit-kunjadiya-07/output/snake.svg" width="100%" />
+</p>
 
-<img src="https://raw.githubusercontent.com/harshit-kunjadiya-07/harshit-kunjadiya-07/output/snake.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
 
 ---
 
